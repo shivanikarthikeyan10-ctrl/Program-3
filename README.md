@@ -20,11 +20,11 @@ ALGORITHM:
 
 4. Use a for loop that continues as long as num1 > 0 or num2 > 0:
 
-  a. Add the last digits of num1 and num2 and store in sum.
+    a. Add the last digits of num1 and num2 and store in sum.
 
-  b. If sum is greater than or equal to 10, increment carry by 1.
+    b. If sum is greater than or equal to 10, increment carry by 1.
 
-  c. Remove the last digit from num1 and num2 by dividing each by 10.
+    c. Remove the last digit from num1 and num2 by dividing each by 10.
 
 5. After the loop ends, print the value of carry.
 
@@ -92,17 +92,17 @@ ALGORITHM:
 
 5. Use a while loop that runs as long as var is not equal to 0:
 
-  a. Extract the last digit of var using var % 10 and store it in var1.
+    a. Extract the last digit of var using var % 10 and store it in var1.
 
-  b. Add the cube of var1 to sum using pow(var1, 3).
+    b. Add the cube of var1 to sum using pow(var1, 3).
 
-  c. Remove the last digit from var by dividing it by 10.
+    c. Remove the last digit from var by dividing it by 10.
 
 6. After the loop, check if sum is equal to num:
 
-  a. If true, print that num is an Armstrong number.
+    a. If true, print that num is an Armstrong number.
 
-  b. If false, print that num is not an Armstrong number.
+    b. If false, print that num is not an Armstrong number.
 
 7. End the program.
 
@@ -161,11 +161,17 @@ Write a program in C to read n number of values in an array and display it in re
 ALGORITHM:
 
 1. Start the program.
+  
 2. Declare an integer variable n to store the size of the array.
+   
 3. Read the value of n from the user using scanf.
+   
 4. Declare an integer array of size n.
+   
 5. Use a for loop from 0 to n-1 to read n elements into the array using scanf.
+    
 6. Use another for loop from n-1 down to 0 to print the elements of the array in reverse order.
+    
 7. End the program.
 
 
@@ -218,9 +224,13 @@ Write a C program to delete first element in an array
 ALGORITHM:
 
 1.Start the program.
+
 2. Declare an integer array of size 11.
+  
 3. Use a for loop from 0 to 10 to read 11 elements into the array using scanf.
+   
 4. Use another for loop from index 2 to 10 to print the elements of the array starting from the 3rd element.
+   
 5. End the program.
 
 
@@ -290,9 +300,9 @@ ALGORITHM:
 
 7. Use another for loop from 0 to num-1 to count:
 
-  a. Even numbers and increment the even counter.
+      a. Even numbers and increment the even counter.
 
-  b. Odd numbers and increment the odd counter.
+      b. Odd numbers and increment the odd counter.
 
 8. Print the total sum, the count of even numbers, and the count of odd numbers.
 
